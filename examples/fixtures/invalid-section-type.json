@@ -1,0 +1,5 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "x",
+  "baseline": "cluster"
+}

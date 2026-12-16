@@ -1,0 +1,7 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "np102-missing-default-deny-egress-none",
+  "baseline": {
+    "egress": "none"
+  }
+}

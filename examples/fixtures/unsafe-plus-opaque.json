@@ -1,0 +1,14 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "unsafe-plus-opaque",
+  "baseline": {
+    "ingress": "partial"
+  },
+  "internet": {
+    "ingress": "opaque",
+    "egress": "allowed"
+  },
+  "hostNetwork": {
+    "allowed": true
+  }
+}

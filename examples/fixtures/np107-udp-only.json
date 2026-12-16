@@ -1,0 +1,9 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "np107-udp-only",
+  "protocols": {
+    "allowed": [
+      "UDP"
+    ]
+  }
+}

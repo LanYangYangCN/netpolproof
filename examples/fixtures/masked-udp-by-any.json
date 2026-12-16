@@ -1,0 +1,13 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "masked-udp-by-any",
+  "ports": {
+    "mode": "any"
+  },
+  "protocols": {
+    "allowed": [
+      "TCP",
+      "UDP"
+    ]
+  }
+}

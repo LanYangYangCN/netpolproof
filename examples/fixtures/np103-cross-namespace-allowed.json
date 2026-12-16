@@ -1,0 +1,7 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "np103-cross-namespace-allowed",
+  "isolation": {
+    "crossNamespace": "allowed"
+  }
+}

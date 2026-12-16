@@ -1,0 +1,11 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "masked-baseline-by-crossns",
+  "baseline": {
+    "ingress": "partial",
+    "egress": "partial"
+  },
+  "isolation": {
+    "crossNamespace": "allowed"
+  }
+}

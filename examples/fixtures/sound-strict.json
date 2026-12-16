@@ -1,0 +1,26 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "sound-strict",
+  "baseline": {
+    "ingress": "cluster",
+    "egress": "cluster"
+  },
+  "isolation": {
+    "crossNamespace": "denied"
+  },
+  "internet": {
+    "ingress": "blocked",
+    "egress": "blocked"
+  },
+  "ports": {
+    "mode": "exact"
+  },
+  "protocols": {
+    "allowed": [
+      "TCP"
+    ]
+  },
+  "hostNetwork": {
+    "allowed": false
+  }
+}

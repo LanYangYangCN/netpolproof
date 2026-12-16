@@ -1,0 +1,7 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "np106-all-ports-on-app-path",
+  "ports": {
+    "mode": "any"
+  }
+}

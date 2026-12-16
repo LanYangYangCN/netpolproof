@@ -1,0 +1,13 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "np111-opaque-multi",
+  "ports": {
+    "mode": "opaque"
+  },
+  "protocols": {
+    "allowed": "opaque"
+  },
+  "hostNetwork": {
+    "allowed": "opaque"
+  }
+}

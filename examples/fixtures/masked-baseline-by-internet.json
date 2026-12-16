@@ -1,0 +1,12 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "masked-baseline-by-internet",
+  "baseline": {
+    "ingress": "partial",
+    "egress": "partial"
+  },
+  "internet": {
+    "ingress": "allowed",
+    "egress": "allowed"
+  }
+}

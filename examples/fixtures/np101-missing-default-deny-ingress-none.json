@@ -1,0 +1,7 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "np101-missing-default-deny-ingress-none",
+  "baseline": {
+    "ingress": "none"
+  }
+}

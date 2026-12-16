@@ -1,0 +1,7 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "np104-internet-ingress-allowed",
+  "internet": {
+    "ingress": "allowed"
+  }
+}

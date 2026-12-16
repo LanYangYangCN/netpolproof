@@ -1,0 +1,27 @@
+{
+  "schema": "netpolproof.policy.v1",
+  "name": "multi-unsafe",
+  "baseline": {
+    "ingress": "partial",
+    "egress": "partial"
+  },
+  "isolation": {
+    "crossNamespace": "allowed"
+  },
+  "internet": {
+    "ingress": "allowed",
+    "egress": "allowed"
+  },
+  "ports": {
+    "mode": "any"
+  },
+  "protocols": {
+    "allowed": [
+      "TCP",
+      "UDP"
+    ]
+  },
+  "hostNetwork": {
+    "allowed": true
+  }
+}
